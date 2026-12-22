@@ -1,0 +1,58 @@
+/* MiConta — tokens de marca. Origen: SVG del logo (#075334, #52C77D, #71E996, #17221D, #F9FCFA, #EAF6EE). */
+:root {
+  /* Marca */
+  --mc-brand-900: #17221d; /* tinta */
+  --mc-brand-700: #075334; /* primario */
+  --mc-brand-500: #52c77d; /* acento (solo relleno/iconos/gráficos, no texto sobre claro) */
+  --mc-brand-300: #71e996; /* acento claro */
+  --mc-brand-100: #cfebd9;
+  --mc-brand-50:  #eaf6ee;
+
+  /* Semánticos (claro) */
+  --mc-bg: #f9fcfa;
+  --mc-surface: #ffffff;
+  --mc-surface-soft: #eaf6ee;
+  --mc-border: #c9ddd0;
+  --mc-text: #17221d;
+  --mc-text-muted: #4f5f57;
+  --mc-primary: #075334;
+  --mc-on-primary: #f9fcfa;
+  --mc-accent: #52c77d;
+  --mc-focus: #075334;
+
+  /* Estado y dominio contable */
+  --mc-income: #075334;   /* ingresos */
+  --mc-expense: #b42318;  /* gastos */
+  --mc-warning: #8a5a00;
+  --mc-info: #1f5fa8;
+  --mc-danger: #b42318;
+
+  /* Forma y espacio */
+  --mc-radius-sm: 8px;
+  --mc-radius-md: 12px;
+  --mc-radius-lg: 20px;
+  --mc-tap: 48px;          /* tamaño mínimo táctil */
+  --mc-font: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --mc-bg: #0e1613; --mc-surface: #15201a; --mc-surface-soft: #1c2b23;
+    --mc-border: #2c4036; --mc-text: #f9fcfa; --mc-text-muted: #9db0a5;
+    --mc-primary: #71e996; --mc-on-primary: #0e1613; --mc-accent: #52c77d; --mc-focus: #71e996;
+    --mc-income: #71e996; --mc-expense: #ff8e85; --mc-warning: #f2b84b;
+    --mc-info: #7db7f5; --mc-danger: #ff8e85;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --mc-bg: #0e1613; --mc-surface: #15201a; --mc-surface-soft: #1c2b23;
+  --mc-border: #2c4036; --mc-text: #f9fcfa; --mc-text-muted: #9db0a5;
+  --mc-primary: #71e996; --mc-on-primary: #0e1613; --mc-accent: #52c77d; --mc-focus: #71e996;
+  --mc-income: #71e996; --mc-expense: #ff8e85; --mc-warning: #f2b84b;
+  --mc-info: #7db7f5; --mc-danger: #ff8e85;
+}
+
+body { background: var(--mc-bg); color: var(--mc-text); font-family: var(--mc-font); }
+:focus-visible { outline: 3px solid var(--mc-focus); outline-offset: 2px; }
