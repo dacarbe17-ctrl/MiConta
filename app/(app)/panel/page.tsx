@@ -82,6 +82,7 @@ export default async function Panel({ searchParams }: { searchParams: Promise<{ 
           <div className="sub">{ann?.balance ? `A ${fmtDate(ann.balance.date)}` : "Sin saldo registrado"}</div></div>
       </div>
 
+      <p><Link href={`/resumen?year=${year}`}>Abrir detalle mensual y descargar Excel</Link></p>
       <div className="card" style={{ marginBottom: 20 }}>
         <h2>Ingresos y gastos de {year}</h2>
         {months.length ? <MonthlyChart data={months} /> : <p className="muted">Sin datos.</p>}
