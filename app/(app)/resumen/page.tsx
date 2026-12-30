@@ -51,7 +51,7 @@ export default async function Resumen({ searchParams }: { searchParams: Promise<
       for (let y = 2022; y <= year; y++) {
         const month = y + "-" + String(m).padStart(2, "0"), key = month + ":" + c.id;
         const real = activeMonths.has(month) ? (actual.get(key) ?? 0) : null;
-        const forecast = planned.get(key) ?? previous;
+        const forecast: number | null = planned.get(key) ?? previous;
         if (y === year) months.push({ actual: real, planned: forecast });
         previous = real ?? forecast;
       }
